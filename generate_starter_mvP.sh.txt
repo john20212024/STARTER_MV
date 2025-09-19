@@ -1,0 +1,2 @@
+chmod +x generate_starter_mvp.sh
+./generate_starter_mvp.sh
